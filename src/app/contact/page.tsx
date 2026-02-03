@@ -168,7 +168,7 @@ export default function ContactPage() {
                           className="w-full px-4 py-3 bg-transparent border border-primary/20 
                                      text-primary focus:border-accent focus:outline-none 
                                      transition-colors"
-                          placeholder="Your name"
+                          placeholder="Harits Setiono"
                         />
                       </div>
 

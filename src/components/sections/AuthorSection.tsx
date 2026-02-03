@@ -52,7 +52,7 @@ export function AuthorSection() {
                 </div>
               </div>
               
-              {/* Uncomment and use when adding real photo:
+              
               <Image
                 src="/images/portrait.jpg"
                 alt="Portrait"
@@ -61,7 +61,7 @@ export function AuthorSection() {
                 sizes="(max-width: 768px) 100vw, 40vw"
                 priority
               />
-              */}
+              
 
               {/* Subtle frame accent */}
               <div className="absolute top-4 right-4 bottom-4 left-4 border border-accent/20 pointer-events-none" />
@@ -78,8 +78,8 @@ export function AuthorSection() {
 
             <ScrollReveal delay={0.5}>
               <h2 className="heading-large text-primary mb-8">
-                {/* TODO: Replace with your name */}
-                Your Name
+                {/* TODO: Replace with Harits Setiono */}
+                Harits Setiono
               </h2>
             </ScrollReveal>
 
@@ -96,7 +96,7 @@ export function AuthorSection() {
             <ScrollReveal delay={0.7}>
               <p className="text-body">
                 {/* TODO: Add another paragraph if needed */}
-                Based in [Location]. Committed to research that bridges theoretical
+                Based in Indonesia. Committed to research that bridges theoretical
                 foundations with practical, ethical applications.
               </p>
             </ScrollReveal>
@@ -105,7 +105,7 @@ export function AuthorSection() {
               <div className="mt-10 flex items-center gap-6">
                 {/* TODO: Add your actual links */}
                 <a
-                  href="mailto:your@email.com"
+                  href="mailto:haritssetiono2304@gmail.com"
                   className="editorial-link"
                 >
                   Email

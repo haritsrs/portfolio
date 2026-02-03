@@ -52,7 +52,7 @@ export function ClosingSection() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 border-t border-primary/10 pt-8">
           <p className="text-small text-primary/40">
             {/* TODO: Update year and name */}
-            © {new Date().getFullYear()} Your Name. All rights reserved.
+            © {new Date().getFullYear()} Harits Setiono. All rights reserved.
           </p>
           
           <div className="flex items-center gap-6">

@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title: "Portfolio | AI/ML Researcher",
   description: "Research portfolio of an AI/ML student researcher. Exploring the intersection of machine learning, cognition, and responsible AI development.",
   keywords: ["AI", "ML", "Machine Learning", "Research", "Portfolio"],
-  authors: [{ name: "TODO: Your Name" }],
+  authors: [{ name: "TODO: Harits Setiono" }],
   openGraph: {
     title: "Portfolio | AI/ML Researcher",
     description: "Research portfolio of an AI/ML student researcher.",

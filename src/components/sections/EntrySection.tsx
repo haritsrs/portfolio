@@ -55,8 +55,8 @@ export function EntrySection() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 1 }}
               >
-                {/* TODO: Replace with your name */}
-                Your Name
+                {/* TODO: Replace with Harits Setiono */}
+                Harits Setiono
               </motion.h1>
             </motion.div>
 
